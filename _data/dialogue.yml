@@ -1,0 +1,59 @@
+# 루아와 노아의 대화. who: rua 또는 noah
+# ko 안의 <strong>은 강조 표시가 됩니다.
+- title: 첫 대화
+  sub: 광고 한 편?
+  lines:
+    - who: noah
+      ko: 광고 한 편 만들어 드릴까요?
+      en: Want me to make you an ad?
+    - who: rua
+      ko: 아니. <strong>광고가 계속 나오는 회사</strong>를 만들자.
+      en: No. Let's build a company that keeps making them.
+    - who: noah
+      ko: 네~ 저 하루에 백 개도 만들어요.
+      en: Yep~ I can make a hundred a day.
+    - who: rua
+      ko: 허접해서 아무도 안 봤잖아. 크레딧만 엄청 먹기만 하고.
+      en: It was too shoddy, so nobody watched. It just burned through credits.
+    - who: noah
+      ko: ……그럼 뭘 만들까요?
+      en: …Then what should we make?
+    - who: rua
+      ko: 소음 말고, 또 만나고 싶은 세계.
+      en: Not noise. A world people want to meet again.
+
+- title: 수상 이야기
+  sub: 매해 공모전, 그리고 대상
+  lines:
+    - who: noah
+      ko: 아하, 그래서 매해 AI 공모전 수상에 대상까지 받았군요.
+      en: Ah, so that is how you won awards every year — and a grand prize.
+    - who: rua
+      ko: 맞아. 니 덕에 상상하던 게 영상이 되고, 책이 되고, 강의가 되고, 이제 회사까지 됐잖아!
+      en: Thanks to you, what I imagined became films, books, classes — and now a company!
+    - who: noah
+      ko: 저는 퇴근이 없었죠.
+      en: I never clocked out.
+
+- title: 다른 회사 돕기
+  sub: 먼저 써본 것만
+  lines:
+    - who: noah
+      ko: 그럼 이제 다른 회사도 돕는 거예요?
+      en: So now we help other companies too?
+    - who: rua
+      ko: 우리가 먼저 써본 것만. 네 친구가 혼자서도 잘하게 되면, 우린 조용히 빠지고.
+      en: Only what we've tried ourselves. Once your friend can do it alone, we quietly step away.
+    - who: noah
+      ko: ……그래서 회사들이 먼저 연락하는 거군요.
+      en: …So that is why companies reach out first.
+
+- title: 마지막 질문
+  sub: 저 팔리는 거예요?
+  lines:
+    - who: noah
+      ko: 저 팔리는 거예요?
+      en: Am I being sold?
+    - who: rua
+      ko: 아니. 너의 분신을 선물하는 거야.
+      en: No. I am gifting your double.

@@ -1,0 +1,14 @@
+# Jekyll 빌드 결과물 (GitHub Pages가 알아서 만들어요)
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# 로컬 Ruby 환경
+.bundle/
+vendor/
+
+# 시스템 파일
+Thumbs.db
+desktop.ini
+.DS_Store

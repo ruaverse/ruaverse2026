@@ -1,0 +1,24 @@
+# 사이트 기본 정보
+title: RuaVerse | 루아와 노아
+description: >-
+  사람 1명과 AI 1명으로 책을 쓰고, 강의하고, 영상을 만들고, 회사를 운영해 본 구조를
+  작은 회사에 심어 드립니다. 광고 한 편이 아니라 광고가 계속 나오는 시스템.
+description_en: Not one ad. A company that keeps making them.
+lang: ko
+email: ruaverse@gmail.com
+mail_subject: ruaverse.com에서 문의합니다
+
+# GitHub Pages 주소: https://ruaverse.github.io/ruaverse2026/
+# 나중에 ruaverse.com 도메인을 연결하면 baseurl을 ""로 바꾸세요.
+url: https://ruaverse.github.io
+baseurl: /ruaverse2026
+
+# 캐릭터 비율: 키 비교 시트 기준 루아 500px, 노아 337px
+noah_ratio: 0.674
+
+# 빌드에서 뺄 파일
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock

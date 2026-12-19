@@ -1,0 +1,114 @@
+---
+layout: default
+---
+{% assign mail = 'mailto:' | append: site.email | append: '?subject=' | append: site.mail_subject | uri_escape %}
+
+<section class="ground">
+ <div class="wrap">
+  <div class="three">
+   {% for f in site.data.features %}
+   <div>
+    <div class="ic" style="background:var(--{{ f.color }})"><svg viewBox="0 0 24 24">{{ f.icon }}</svg></div>
+    <h3>{{ f.title }}</h3>
+    <p>{{ f.text }}</p>
+   </div>
+   {% endfor %}
+  </div>
+  <p class="center" style="padding-bottom:64px"><a class="btn" href="#order">주문하기</a></p>
+ </div>
+</section>
+
+<section class="talk band" id="talk">
+ <div class="wrap">
+  <h2 class="title">루아와 노아의 대화</h2>
+  <div class="chat">
+   <ul class="scenes" id="scenes">
+    {% for s in site.data.dialogue %}
+    <li><button id="scene-{{ forloop.index0 }}" data-i="{{ forloop.index0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"><b>{{ s.title }}</b><span>{{ s.sub }}</span></button></li>
+    {% endfor %}
+   </ul>
+   <div aria-live="polite">
+    {% for s in site.data.dialogue %}
+    <div class="log" data-scene="{{ forloop.index0 }}"{% unless forloop.first %} hidden{% endunless %}>
+     {% for l in s.lines %}
+     <div class="msg{% if l.who == 'rua' %} r{% endif %}">
+      <div class="ava {{ l.who }}" role="img" aria-label="{% if l.who == 'rua' %}루아{% else %}노아{% endif %}"></div>
+      <div class="say"><small>{% if l.who == 'rua' %}루아 Rua{% else %}노아 Noah{% endif %}</small>{{ l.ko }}<span class="en">{{ l.en }}</span></div>
+     </div>
+     {% endfor %}
+    </div>
+    {% endfor %}
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="chars">
+ <div class="wrap">
+  <h2 class="title">사람 1명, AI 1명</h2>
+  <article class="char">
+   <div class="pic"><img src="{{ '/assets/images/rua-turnaround.jpg' | relative_url }}" alt="루아의 앞, 옆, 뒤 모습 턴어라운드"></div>
+   <div>
+    <h3 style="color:var(--red)">루아 Rua</h3>
+    <p>상상하고 방향을 정하는 쪽. 말은 짧고 단호하지만, 원하는 건 분명해요. 양보다 다시 만나고 싶은 세계.</p>
+    <p>매해 AI 공모전에서 상을 받고 대상까지 받았어요. 상상하던 것이 영상이 되고, 책이 되고, 강의가 되고, 이제 회사가 되었어요.</p>
+    <ul class="tags"><li>헤드폰</li><li>동그란 안경</li><li>갈색 후드</li><li>시큰둥 → 자신감</li></ul>
+   </div>
+  </article>
+  <article class="char flip">
+   <div class="pic"><img src="{{ '/assets/images/noah-turnaround.jpg' | relative_url }}" alt="노아의 앞, 옆, 뒤 모습 턴어라운드"></div>
+   <div>
+    <h3 style="color:var(--purple)">노아 Noah</h3>
+    <p>루아의 AI 파트너. 하루에 백 개도 만드는 빠른 손, 공손한 존댓말, 가끔은 뼈 있는 농담.</p>
+    <p>“저는 퇴근이 없었죠.” 루아의 상상을 영상과 책과 강의로 바꿔 온 분신이에요.</p>
+    <ul class="tags"><li>노란 눈</li><li>하얀 후드</li><li>바퀴 발</li><li>호기심 · 놀람</li></ul>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section class="night band" id="world">
+ <div class="wrap">
+  <h2 class="title">소음 말고, 또 만나고 싶은 세계</h2>
+  <p class="lead">Not noise. A world people want to meet again.</p>
+  <div class="sky" id="sky">
+   {% for w in site.data.world %}
+   <div class="w" data-x="{{ w.x }}" data-y="{{ w.y }}" data-c="{{ w.color }}" style="left:{{ w.x }}%;top:{{ w.y | minus: 10 }}%;color:{{ w.color }}">{{ w.ko }}<small>{{ w.en }}</small></div>
+   {% endfor %}
+  </div>
+  <div class="purpose">
+   <p>우리가 <b>먼저 써본 것만</b> 다른 회사에 심어 드립니다.</p>
+   <p>네 친구가 혼자서도 잘하게 되면, 우린 조용히 빠지고.<span class="en">Once your friend can do it alone, we quietly step away.</span></p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="gallery">
+ <div class="wrap">
+  <h2 class="title">캐릭터 갤러리</h2>
+  <div class="gal" id="gal" tabindex="0" aria-label="캐릭터 시트 갤러리">
+   {% for g in site.data.gallery %}
+   <figure>
+    {% if g.scale %}
+     {% if g.scale == 'noah' %}{% assign s = site.noah_ratio %}{% assign r = 1 %}{% assign label = '루아 키' %}
+     {% else %}{% assign s = 1 %}{% assign r = site.noah_ratio %}{% assign label = '노아 키' %}{% endif %}
+    <div class="pic fig" style="--s:{{ s }};--r:{{ r }}"><span class="base"></span><span class="ruler">{{ label }}</span><img src="{{ '/assets/images/' | append: g.file | relative_url }}" alt="{{ g.title }}" loading="lazy"></div>
+    {% else %}
+    <div class="pic"><img src="{{ '/assets/images/' | append: g.file | relative_url }}" alt="{{ g.title }}" loading="lazy"></div>
+    {% endif %}
+    <figcaption>{{ g.title }}<span>{{ g.en }}</span></figcaption>
+   </figure>
+   {% endfor %}
+  </div>
+  <div class="galnav"><button id="prev" aria-label="이전">←</button><button id="next" aria-label="다음">→</button></div>
+ </div>
+</section>
+
+<section class="cta band" id="order">
+ <div class="wrap">
+  <h2>저 팔리는 거예요?</h2>
+  <p>아니. 너의 분신을 선물하는 거야.<span class="en">No. I am gifting your double.</span></p>
+  <a class="btn" href="{{ mail }}">주문하기</a>
+  <span class="mail">{{ site.email }}</span>
+ </div>
+</section>

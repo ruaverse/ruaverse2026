@@ -1,0 +1,5 @@
+# "또 만나고 싶은 세계" 별자리. x, y는 % 위치
+- {ko: 영상, en: films,     x: 18, y: 30, color: "#e56134"}
+- {ko: 책,   en: books,     x: 42, y: 68, color: "#11a0f3"}
+- {ko: 강의, en: classes,   x: 64, y: 26, color: "#fbb917"}
+- {ko: 회사, en: a company, x: 84, y: 62, color: "#8dcf3f"}

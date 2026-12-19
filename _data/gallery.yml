@@ -1,0 +1,28 @@
+# 캐릭터 갤러리. 파일은 assets/images/ 안에 있어요.
+# scale을 쓰면 키 비교 비율로 그려집니다 (rua = 기준 키, noah = _config.yml의 noah_ratio).
+- file: rua-fig.jpg
+  title: 루아 기본
+  en: Basic · 기준 키
+  scale: rua
+- file: noah-fig.jpg
+  title: 노아 기본
+  en: Basic · 루아 키의 67%
+  scale: noah
+- file: height-chart.jpg
+  title: 키 비교
+  en: Height chart
+- file: rua-emote.jpg
+  title: 루아 표정
+  en: Emotes
+- file: rua-cloth.jpg
+  title: 루아 의상
+  en: Clothes
+- file: rua-detail.jpg
+  title: 루아 디테일
+  en: Details
+- file: rua-turnaround.jpg
+  title: 루아 턴어라운드
+  en: Turnaround
+- file: noah-turnaround.jpg
+  title: 노아 턴어라운드
+  en: Turnaround

@@ -1,0 +1,13 @@
+# 히어로 아래 3단 소개. color는 CSS 변수 이름, icon은 SVG 안쪽 path
+- title: 상상이 콘텐츠가 될 때까지
+  text: 영상, 책, 강의. 사람 1명과 AI 1명이 직접 만들어 온 결과물이에요.
+  color: red
+  icon: '<path d="M4 5h16v14H4z"/><path d="M10 9l5 3-5 3z"/>'
+- title: 광고가 계속 나오는 구조
+  text: 한 편을 만드는 대신, 광고가 계속 나오는 시스템을 회사 안에 심어요.
+  color: blue
+  icon: '<path d="M4 12a8 8 0 0 1 14-5"/><path d="M18 3v4h-4"/><path d="M20 12a8 8 0 0 1-14 5"/><path d="M6 21v-4h4"/>'
+- title: 혼자 하게 되면 빠져요
+  text: 우리가 먼저 써본 것만. 스스로 잘하게 되면 우린 조용히 빠집니다.
+  color: green
+  icon: '<path d="M5 12l4 4 10-10"/>'
